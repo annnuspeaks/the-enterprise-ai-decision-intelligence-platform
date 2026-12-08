@@ -57,6 +57,21 @@ const Footer = () => {
             <h3>Our Other Products</h3>
 
             <a
+              href="https://intellixx.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              My Portfolio | Anurag Shukla
+            </a>
+
+            <a
+              href="https://novapdftools.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              NovaPDFTools | PDF Tools
+            </a>
+            <a
               href="https://fraudmatrix.vercel.app/"
               target="_blank"
               rel="noreferrer"
