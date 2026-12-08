@@ -51,6 +51,7 @@ const Footer = () => {
             <Link to="/features">Features</Link>
             <Link to="/technology">Technology</Link>
             <Link to="/dashboard">Dashboard</Link>
+            <Link to="/contact">Contact</Link>
           </div>
 
           <div className="nexora-footer__column">
